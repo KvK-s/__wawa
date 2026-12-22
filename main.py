@@ -6,3 +6,9 @@
 #Accept Both. Принять оба изменения в двух ветках, в каждой будет свой код.
 #Ручное редактирование маркеров не требуется так как выше перечисленные три кнопки работают автономно.
 
+#ссылка на issue, PR, kanban project
+#https://github.com/KvK-s/__wawa/issues/1
+#https://github.com/KvK-s/__wawa/pull/2
+#https://github.com/users/KvK-s/projects/3
+
+#выполнено в репозитории __wawa https://github.com/KvK-s/__wawa
